@@ -1,8 +1,14 @@
+"use client";
+import { useAuth } from "@clerk/nextjs";
 import Link from "next/link";
 
 export default function AdminDashboard() {
+  const { userId } = useAuth();
   return (
     <div>
+      <p className="text-amber-300 bg-neutral-800 w-fit p-4 rounded-full">
+        <span className="text-orange-400 font-bold">userId:</span> {userId}
+      </p>
       <h1 className="text-2xl font-bold text-zinc-900 dark:text-zinc-100 mb-6">
         CMS Dashboard
       </h1>
