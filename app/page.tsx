@@ -97,7 +97,7 @@ export default async function Home() {
 
           {/* Main area with tabs and photos */}
           <div className="flex-1 min-w-0">
-            <h2 className="text-lg font-semibold text-zinc-900 mb-4">
+            <h2 className="text-lg font-semibold text-zinc-900 mb-2 mt-5 bg-white/10 backdrop-blur-[6px] w-fit px-3 py-1 rounded-full">
               Our Animals
             </h2>
             <PhotoGrid breeds={breeds} photos={photos} />
