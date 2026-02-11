@@ -27,8 +27,11 @@ export default function PhotoGrid({ breeds, photos }: PhotoGridProps) {
   return (
     <div>
       {/* Tabs */}
-      <div className="bg-white/10 backdrop-blur-[6px] rounded-xl border border-zinc-500/40 mb-6 px-2">
-        <nav className="flex gap-1 overflow-x-auto pb-px" aria-label="Breeds">
+      <div className="bg-white/10 backdrop-blur-[6px] rounded-full overflow-hidden border border-zinc-500/40 mb-6 px-2">
+        <nav
+          className="flex gap-1 overflow-x-auto pb-px px-3"
+          aria-label="Breeds"
+        >
           {breeds.map((breed) => (
             <button
               key={breed.$id}
